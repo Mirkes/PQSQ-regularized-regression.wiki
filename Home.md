@@ -12,7 +12,7 @@ where N is the number of datapoints, m is the number of observations, x are depe
 
 - 'black hole' trick for introducing sparsity in the regression estimation
 
-Unlike pure L1-based penalty, the coefficients of regression diminish with increase of $\lambda$ but there is nothing to shrink them to exact zero values, same as in ridge regression. However, it is relatively straightforward to modify the algorithm, to achieve sparsity of the regression solution. The 'black hole' trick consists in eliminating from regression training after each iteration all regression coefficients $\beta^k$ smaller by absolute value than a given parameter $\epsilon$ ('black hole radius'). Those regression coefficients which have passed the 'black hole radius' are put to zero and do not have any chance to change their values in the next iterations.
+Unlike pure L1-based penalty, the coefficients of PQSQ-regularized regression diminish with increase of $\lambda$ but there is nothing to shrink them to exact zero values, same as in ridge regression. However, it is relatively straightforward to modify the algorithm, to achieve sparsity of the regression solution. The 'black hole' trick consists in eliminating from regression training after each iteration all regression coefficients $\beta^k$ smaller by absolute value than a given parameter $\epsilon$ ('black hole radius'). Those regression coefficients which have passed the 'black hole radius' are put to zero and do not have any chance to change their values in the next iterations.
 
 ### Time performance comparison for 8 datasets of various sizes
 
