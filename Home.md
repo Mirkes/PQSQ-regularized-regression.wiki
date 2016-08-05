@@ -8,10 +8,11 @@ PQSQ-based regularized regression is a solution of the following optimization pr
 
 ![](https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/formulas/RegularizedRegressionPQSQ.png)
 
-where N is the number of datapoints, m is the number of observations, x are dependent and y is independent variables, $\beta$ are regression coefficients, $\lambda$ is the regularization parameter, and u(x) is a piecewise quadratic function penalizing the absolute values of the regression coefficients. u(x) can imitate L1 norm (lasso-like) or the mixture of L1 and L2 norm (elastic net-like) or any other penalty. 
+where N is the number of datapoints, m is the number of observations, x are dependent and y is independent variables, $\beta$ are regression coefficients, $\lambda$ is the regularization parameter, and u(x) is a piecewise quadratic function penalizing the absolute values of the regression coefficients. u(x) can imitate L1 norm (lasso-like) or the mixture of L1 and L2 norm (elastic net-like) or any other penalty. Solution of this problem can be found by iterations; at each iteration a simply modified system of linear equations for usual regression is solved. Convergence of the algorithm is guaranteed by the general theory of the cones of minorant functions.
 
 - 'black hole' trick for introducing sparsity in the regression estimation
 
+Unlike pure L1-based penalty, the coefficients of regression diminish with increase of $\lambda$ but there is nothing to shrink them to exact zero values, same as in ridge regression. However, it is relatively straightforward to modify the algorithm, to achieve sparsity of the regression solution. The 'black hole' trick consists in eliminating from regression training after each iteration all regression coefficients $\beta^k$ smaller by absolute value than a given parameter $\epsilon$ ('black hole radius'). Those regression coefficients which have passed the 'black hole radius' are put to zero and do not have any chance to change their values in the next iterations.
 
 ### Time performance comparison for 8 datasets of various sizes
 
