@@ -18,15 +18,15 @@ Welcome to the PQSQ-regularized-regression wiki! Here you have short introductio
 
 ### Links to the datasets used in the PQSQ method testing (most are from UC Irvine Machine Learning Repository, Regression tasks)
 
-[Breast cancer Wisconsin](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Prognostic))
+[Breast cancer Wisconsin dataset](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Prognostic))
 
-Prostate cancer: original example from [the seminal LASSO paper](http://statweb.stanford.edu/~tibs/lasso/lasso.pdf)
+Prostate cancer dataset: original example from [the seminal LASSO paper](http://statweb.stanford.edu/~tibs/lasso/lasso.pdf)
 
 [ENergy Efficiency (ENB2012) dataset](https://archive.ics.uci.edu/ml/datasets/Energy+efficiency)
 
-[Parkinsons Telemonitoring](https://archive.ics.uci.edu/ml/datasets/Parkinsons+Telemonitoring)
+[Parkinsons Telemonitoring dataset](https://archive.ics.uci.edu/ml/datasets/Parkinsons+Telemonitoring)
 
-[Communities and Crime](https://archive.ics.uci.edu/ml/datasets/Communities+and+Crime). Note: 'Crime reduced' dataset has been formed by selecting each 10th row of the complete Crime matrix.
+[Communities and Crime dataset](https://archive.ics.uci.edu/ml/datasets/Communities+and+Crime). Note: 'Crime reduced' dataset has been formed by selecting each 10th row of the complete Crime matrix.
 
 [Forest Fires dataset](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
 
