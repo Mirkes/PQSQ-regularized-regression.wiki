@@ -8,6 +8,8 @@ PQSQ-based regularized regression is a solution of the following optimization pr
 
 ![](https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/formulas/RegularizedRegressionPQSQ.png)
 
+where N is the number of datapoints, m is the number of observations, x are dependent and y is independent variables, \beta are regression coefficients, \lambda is the regularization parameter, and u(x) is a piecewise quadratic function penalizing the absolute values of the regression coefficients. u(x) can imitate L1 norm (lasso-like) or the mixture of L1 and L2 norm (elastic net-like) or any other penalty. 
+
 - 'black hole' trick for introducing sparsity in the regression estimation
 
 
