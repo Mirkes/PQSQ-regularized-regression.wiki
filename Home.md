@@ -1,9 +1,12 @@
-Welcome to the PQSQ-regularized-regression wiki! Here you have short introduction into PQSQ-based regression regularization method. This page also contains some Supplementary Material to the paper "Piece-wise quadratic approximations of arbitrary error functions for fast and robust machine learning" by A.N.Gorban, E.Mirkes, A.Zinovyev.
+Welcome to the PQSQ-regularized-regression wiki! Here you have short introduction into PQSQ-based regression regularization method. This page also contains some Supplementary Material to the paper ["Piece-wise quadratic approximations of arbitrary error functions for fast and robust machine learning"](https://arxiv.org/pdf/1605.06276.pdf) by A.N.Gorban, E.Mirkes, A.Zinovyev.
 
 ### Brief description of the algorithm for PQSQ-based regularization method
 
 - basic approach to regularized regression using arbitrary regularization term approximated by PQSQ function
 
+PQSQ-based regularized regression is a solution of the following optimization problem
+
+![](https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/formulas/RegularizedRegressionPQSQ.png)
 
 - 'black hole' trick for introducing sparsity in the regression estimation
 
