@@ -1,0 +1,24 @@
+Welcome to the PQSQ-regularized-regression wiki! Here you have short introduction into PQSQ-based regularization method. This page also contains some Supplementary Material to the paper "Piece-wise quadratic approximations of arbitrary error functions for fast and robust machine learning" by A.N.Gorban, E.Mirkes, A.Zinovyev.
+
+## Comparison of approximation power for regularized regression for 8 datasets of different sizes
+
+
+
+## Links to the datasets used in comparison (most are from UC Irvine Machine Learning Repository, Regression tasks)
+
+[Breast cancer Wisconsin](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Prognostic))
+
+Prostate cancer: original example from [the seminal LASSO paper](http://statweb.stanford.edu/~tibs/lasso/lasso.pdf)
+
+[ENergy Efficiency (ENB2012) dataset](https://archive.ics.uci.edu/ml/datasets/Energy+efficiency)
+
+[Parkinsons Telemonitoring](https://archive.ics.uci.edu/ml/datasets/Parkinsons+Telemonitoring)
+
+[Forest Fires dataset](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
+
+'Random' regression example was constructed using the code from the MATLAB lasso command documentation:
+
+` n = 1000; p = 250;
+         X = randn(n,p);
+         beta = randn(p,1); beta0 = randn;
+         Y = beta0 + X*beta + randn(n,1);`
