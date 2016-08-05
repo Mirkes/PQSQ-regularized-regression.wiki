@@ -1,10 +1,10 @@
 Welcome to the PQSQ-regularized-regression wiki! Here you have short introduction into PQSQ-based regularization method. This page also contains some Supplementary Material to the paper "Piece-wise quadratic approximations of arbitrary error functions for fast and robust machine learning" by A.N.Gorban, E.Mirkes, A.Zinovyev.
 
-## Comparison of approximation power for regularized regression for 8 datasets of different sizes
+### Comparison of approximation power for regularized regression for 8 datasets of different sizes
 
 
 
-## Links to the datasets used in comparison (most are from UC Irvine Machine Learning Repository, Regression tasks)
+### Links to the datasets used in method testing (most are from UC Irvine Machine Learning Repository, Regression tasks)
 
 [Breast cancer Wisconsin](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Prognostic))
 
