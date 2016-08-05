@@ -8,9 +8,9 @@ Welcome to the PQSQ-regularized-regression wiki! Here you have short introductio
 - 'black hole' trick for introducing sparsity in the regression estimation
 
 
-### Time performance comparison for 8 datasets of different sizes
+### Time performance comparison for 8 datasets of various sizes
 
-
+![Comparing time performance with lasso algorithm](https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/TimePerformanceComparison.png)
 
 ### Comparison with standard lasso of approximation error for regularized regression for 8 datasets of different sizes
 
@@ -25,6 +25,8 @@ Prostate cancer: original example from [the seminal LASSO paper](http://statweb.
 [ENergy Efficiency (ENB2012) dataset](https://archive.ics.uci.edu/ml/datasets/Energy+efficiency)
 
 [Parkinsons Telemonitoring](https://archive.ics.uci.edu/ml/datasets/Parkinsons+Telemonitoring)
+
+[Communities and Crime](https://archive.ics.uci.edu/ml/datasets/Communities+and+Crime). Note: 'Crime reduced' dataset has been formed by selecting each 10th row of the complete Crime matrix.
 
 [Forest Fires dataset](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
 
