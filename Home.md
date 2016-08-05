@@ -16,7 +16,7 @@ Welcome to the PQSQ-regularized-regression wiki! Here you have short introductio
 
 ![MSE Comparison for 8 datasets](https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/MSEComparison_full.png)
 
-### Links to the datasets used in method testing (most are from UC Irvine Machine Learning Repository, Regression tasks)
+### Links to the datasets used in the PQSQ method testing (most are from UC Irvine Machine Learning Repository, Regression tasks)
 
 [Breast cancer Wisconsin](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Prognostic))
 
