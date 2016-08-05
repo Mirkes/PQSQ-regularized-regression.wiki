@@ -2,7 +2,7 @@ Welcome to the PQSQ-regularized-regression wiki! Here you have short introductio
 
 ### Brief description of the algorithm for PQSQ-based regularization method
 
-- basic approach to regularization using arbitrary term
+- basic approach to regularized regression using arbitrary regularization term approximated by PQSQ function
 
 
 - 'black hole' trick for introducing sparsity in the regression estimation
