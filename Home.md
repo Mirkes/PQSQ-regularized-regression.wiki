@@ -2,7 +2,7 @@ Welcome to the PQSQ-regularized-regression wiki! Here you have short introductio
 
 ### Comparison of approximation power for regularized regression for 8 datasets of different sizes
 
-
+![MSEComparison]()
 
 ### Links to the datasets used in method testing (most are from UC Irvine Machine Learning Repository, Regression tasks)
 
