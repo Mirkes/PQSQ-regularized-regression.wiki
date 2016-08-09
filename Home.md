@@ -14,6 +14,13 @@ Below is an example of a PQSQ (piece-wise quadratic function of subquadratic gro
 
 <img height=300 src="https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/PQSQpotential.png"></img>
 
+PQSQ function can be used to approximate spheres in various metrics. For example, below are approximations of a L1 sphere in 2D. The precision of approximation depends on the choice of intervals. In practice, using 5 intervals gives a reasonably precise approximation.
+
+<img src='https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/ApprL1Circle.png' height=200 />
+
+PQSQ regularized regression works just as regularized regression based on L1-norm (lasso) by confining the regression coefficients to a sphere of certain radius:
+
+<img src='https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/PQSQLasso.png' height=400 />
 
 
 - 'black hole' trick for introducing sparsity in the regression estimation
