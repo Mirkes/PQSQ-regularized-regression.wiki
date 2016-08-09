@@ -26,7 +26,7 @@ Unlike pure L1-based penalty, the coefficients of PQSQ-regularized regression di
 
 <img src='https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/TimePerformanceComparison.png' height=200  />
 
-### Comparison with standard lasso of approximation error for regularized regression for 8 datasets of different sizes
+### Comparison with Matlab lasso function of approximation error for regularized regression for 8 datasets of different sizes
 
 ![MSE Comparison for 8 datasets](https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/MSEComparison_full.png)
 
