@@ -22,7 +22,7 @@ Unlike pure L1-based penalty, the coefficients of PQSQ-regularized regression di
 
 <img height=250 src="https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/ExplainingBlackHole.png"/>
 
-### Time performance comparison for 8 datasets of various sizes
+### Time performance comparison for 8 datasets of various sizes (Matlab lasso function, ordinary laptop)
 
 <img src='https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/TimePerformanceComparison.png' height=200  />
 
