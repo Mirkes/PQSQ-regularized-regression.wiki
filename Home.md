@@ -52,8 +52,10 @@ Prostate cancer dataset: original example from [the seminal LASSO paper](http://
 [Forest Fires dataset](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
 
 'Random' regression example was constructed using the code from the MATLAB lasso command documentation:
-
-` n = 1000; p = 250;
+<pre>
+         n = 1000;
+         p = 250;
          X = randn(n,p);
          beta = randn(p,1); beta0 = randn;
-         Y = beta0 + X*beta + randn(n,1);`
+         Y = beta0 + X*beta + randn(n,1);
+</pre>
