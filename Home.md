@@ -1,8 +1,8 @@
 Welcome to the PQSQ-regularized-regression wiki! Here you have short introduction into PQSQ-based regression regularization method. This page also contains some Supplementary Material to the paper ["Piece-wise quadratic approximations of arbitrary error functions for fast and robust machine learning"](https://arxiv.org/pdf/1605.06276.pdf) by A.N.Gorban, E.Mirkes, A.Zinovyev.
 
-### Brief description of the algorithm for PQSQ-based regularization method
+# Brief description of the algorithm for PQSQ-based regularization method
 
-is basic approach to regularise regression using arbitrary regularization term approximated by PQSQ function
+## basic approach to regularise regression using arbitrary regularization term approximated by PQSQ function
 
 PQSQ-based regularized regression is a solution of the following optimization problem
 
@@ -14,30 +14,30 @@ Below is an example of a PQSQ (piece-wise quadratic function of subquadratic gro
 
 <img height=300 src="https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/PQSQpotential.png"></img>
 
-PQSQ function can be used to approximate spheres in various metrics. For example, below are approximations of a L1 sphere in 2D. The precision of approximation depends on the choice of intervals. In practice, using 5 intervals gives a reasonably precise approximation.
+PQSQ function can be used to approximate spheres in various metrics. For example, below are approximations of a _L_<sub>1</sub> sphere in 2D. The precision of approximation depends on the choice of intervals. In practice, using 5 intervals gives a reasonably precise approximation.
 
 <img src='https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/ApprL1Circle.png' height=300 />
 
-PQSQ regularized regression works just as regularized regression based on L1-norm (lasso) by confining the regression coefficients to a sphere of certain radius:
+PQSQ regularized regression works just as regularized regression based on _L_<sub>1</sub>-norm (lasso) by confining the regression coefficients to a sphere of certain radius:
 
 <img src='https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/PQSQLasso.png' height=400 />
 
 
-- 'black hole' trick for introducing sparsity in the regression estimation
+## 'black hole' trick for introducing sparsity in the regression estimation
 
-Unlike pure L1-based penalty, the coefficients of PQSQ-regularized regression diminish with increase of $\lambda$ but there is nothing to shrink them to exact zero values, same as in ridge regression. However, it is relatively straightforward to modify the algorithm, to achieve sparsity of the regression solution. The 'black hole' trick consists in eliminating from regression training after each iteration all regression coefficients $\beta^k$ smaller by absolute value than a given parameter $\epsilon$ ('black hole radius'). Those regression coefficients which have passed the 'black hole radius' are put to zero and do not have any chance to change their values in the next iterations.
+Unlike pure _L_<sub>1</sub>-based penalty, the coefficients of PQSQ-regularized regression diminish with increase of _&lambda;_ but there is nothing to shrink them to exact zero values, same as in ridge regression. However, it is relatively straightforward to modify the algorithm, to achieve sparsity of the regression solution. The 'black hole' trick consists in eliminating from regression training after each iteration all regression coefficients _&beta;<sup>k</sup>_ smaller by absolute value than a given parameter &epsilon; ('black hole radius'). Those regression coefficients which have passed the 'black hole radius' are put to zero and do not have any chance to change their values in the next iterations.
 
 <img height=250 src="https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/ExplainingBlackHole.png"/>
 
-### Time performance comparison for 8 datasets of various sizes (Matlab lasso function, ordinary laptop)
+# Time performance comparison for 8 datasets of various sizes (MatLab lasso function, ordinary laptop)
 
 <img src='https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/TimePerformanceComparison.png' height=200  />
 
-### Comparison with Matlab lasso function of approximation error for regularized regression for 8 datasets of different sizes
+# Comparison with MatLab lasso function of approximation error for regularized regression for 8 datasets of different sizes
 
 ![MSE Comparison for 8 datasets](https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/MSEComparison_full.png)
 
-### Links to the datasets used in the PQSQ method testing (most are from UC Irvine Machine Learning Repository, Regression tasks)
+# Links to the datasets used in the PQSQ method testing (most are from UC Irvine Machine Learning Repository, Regression tasks)
 
 [Breast cancer Wisconsin dataset](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Prognostic))
 
