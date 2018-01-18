@@ -2,15 +2,15 @@ Welcome to the PQSQ-regularized-regression wiki! Here you have short introductio
 
 ### Brief description of the algorithm for PQSQ-based regularization method
 
-- basic approach to regularized regression using arbitrary regularization term approximated by PQSQ function
+is basic approach to regularise regression using arbitrary regularization term approximated by PQSQ function
 
 PQSQ-based regularized regression is a solution of the following optimization problem
 
 <img src="https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/formulas/RegularizedRegressionPQSQ.png" height=100/>
 
-where N is the number of data points, m is the number of attributes, x are dependent and y is independent variables, &beta; are regression coefficients, &lambda; is the regularization parameter, and u(x) is a piecewise quadratic function penalizing the absolute values of the regression coefficients. u(x) can imitate L1 norm (lasso-like) or a mixture of L1 and L2 norm (elastic net-like) or any other penalty. Solution of this problem can be found by iterations; at each iteration a simply modified system of linear equations for usual regression is solved. Convergence of the algorithm is guaranteed by the general theory of the cones of minorant functions.
+where _N_ is the number of data points, _m_ is the number of attributes, _x_ are dependent and _y_ is independent variables, _&beta;_ are regression coefficients, _&lambda;_ is the regularization parameter, and _u_(_x_) is a piecewise quadratic function penalizing the absolute values of the regression coefficients. _u_(_x_) can imitate _L_<sub>1</sub> norm (lasso-like) or a mixture of _L_<sub>1</sub> and _L_<sub>2</sub> norm (elastic net-like) or any other penalty. Solution of this problem can be found by iterations; at each iteration a simply modified system of linear equations for usual regression is solved. Convergence of the algorithm is guaranteed by the general theory of the cones of minorant functions.
 
-Below is an example of a PQSQ (piece-wise quadratic function of subquadratic growth) potential function u(x). f(x) is a majorant function; here it is f(x)=x; the potential is defined with trimming after r3.
+Below is an example of a PQSQ (piece-wise quadratic function of subquadratic growth) potential function _u_(_x_). _f_(_x_) is a majorant function; here it is _f_(_x_)=_x_; the potential is defined with trimming after _r_<sub>3</sub>.
 
 <img height=300 src="https://github.com/Mirkes/PQSQ-regularized-regression/blob/master/For%20paper/PQSQpotential.png"></img>
 
